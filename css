@@ -1,0 +1,87 @@
+/* Import Inter (The web-standard equivalent to SF Pro) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Prioritizes SF Pro for Apple users, falls back to Inter for everyone else */
+    font-family: "SF Pro Display", "SF Pro Text", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #000000; /* Pure black for that OLED Apple look */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased; /* Makes text look crisper */
+}
+
+.container {
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Profile Section */
+.profile {
+    margin-bottom: 32px;
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.022em; /* Apple's specific tracking for titles */
+    margin-bottom: 8px;
+}
+
+p {
+    color: #86868b; /* Apple's secondary text color */
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: -0.011em;
+}
+
+/* Links Section */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link-btn {
+    background-color: #1c1c1e; /* iOS Dark Mode button color */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 18px 20px;
+    border-radius: 12px; /* Apple's smooth corner radius */
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Subtle hover effect */
+.link-btn:hover {
+    background-color: #2c2c2e;
+    transform: scale(0.98); /* Slight press effect */
+}
+
+footer {
+    margin-top: 48px;
+    font-size: 12px;
+    color: #48484a;
+}
